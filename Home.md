@@ -1,6 +1,6 @@
 Welcome to the econApp wiki!
 
-成員架構：
+# 成員架構：
 
 ## 找人
 
