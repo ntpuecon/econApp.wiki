@@ -4,11 +4,11 @@ Welcome to the econApp wiki!
 
 ## 找人
 
-組長： 賀沛芝，林詠翔 (紀茹，奕箴）
+組長： 賀沛芝PEIZHIHE，林詠翔Simmonslin (紀茹jilufu，奕箴aliceliyijhen） 
 
 ## 找事物
 
-組長：世傑，證樺。 組員：何玫儀。（珈𤦹）
+組長：士傑linttttt，證樺raychiu135。 組員：何玫儀jjaaccyy。（珈禎Jewel4869）
 
 ## 經濟數據
 
