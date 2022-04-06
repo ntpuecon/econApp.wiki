@@ -18,3 +18,7 @@
 # 顏色
 
 儘量使用 Martin Lin's team colors, 若要調動只調動opacity（透明度). 
+
+# 字型
+
+Noto Sans TC
