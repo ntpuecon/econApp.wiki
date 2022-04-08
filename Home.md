@@ -8,7 +8,7 @@ Welcome to the econApp wiki!
 
 ## 找事物
 
-組長：士傑linttttt，證樺raychiu135。 組員：何玫儀jjaaccyy。（珈禎Jewel4869）
+組長：士傑linttttt，證樺raychiu135。 組員：何玟儀jjaaccyy。（珈禎Jewel4869）
 
 ## 經濟數據
 
